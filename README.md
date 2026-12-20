@@ -89,15 +89,23 @@ over **Gemini** and **OpenAI** image models, with guardrails, prompt validation 
 ![LLM as Judge](https://img.shields.io/badge/LLM%20as%20Judge-6A1B9A?style=flat)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-455A64?style=flat)
 
-**⚙️ Backend & Languages**
+**💻 Languages & Backend**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white)
 ![Celery](https://img.shields.io/badge/Celery-37814A?style=flat&logo=celery&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST%20APIs-0E75B6?style=flat)
 ![Webhooks](https://img.shields.io/badge/Webhooks-455A64?style=flat)
+
+**🎨 Frontend**
+
+![React](https://img.shields.io/badge/React.js-20232A?style=flat&logo=react&logoColor=61DAFB)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
 **📚 Document Processing**
 
