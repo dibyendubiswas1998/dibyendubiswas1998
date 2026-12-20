@@ -21,14 +21,14 @@
 ### 👨‍💻 About Me
 
 **AI Engineer** with **2.5+ years of hands-on experience** in AI/ML, building **production multi-agent systems**, **RAG platforms** and **AI creative tools for e-commerce**.
-At **Yarnit**, I build the AI backends of **Creative Studio** and **Ad Studio**: deterministic **Google ADK** workflows
-over **Gemini** and **OpenAI** image models, with guardrails, prompt validation and **vision-based image validation** at every stage.
+At **Yarnit**, I build the AI backends of **Creative Studio**, **Ad Studio** and **Blog Generation**: deterministic **Google ADK** workflows
+over **Gemini** and **OpenAI** models, with guardrails, prompt validation and **vision-based image validation** at every stage.
 
 - 🔭 Currently working as an **AI Engineer at Yarnit**
 - 🎓 Completed **BCA from IGNOU** (2023)
 - 🎓 Pursuing an **MCA at Jain University (Online)**, 2027–2029
 - 🌱 Going deeper into **Agentic AI architecture**, **LLM deployment** and **system design**
-- 💬 Ask me about **multi-agent workflows, Google ADK / LangGraph, RAG pipelines, FastAPI, AI image generation**
+- 💬 Ask me about **multi-agent workflows, Google ADK / LangGraph, RAG pipelines, FastAPI, AI image and content generation**
 - 📄 [Download My Resume](https://drive.google.com/file/d/1A7KWD_f-YOK6wgEOrEGg0sye234K3-IR/view)
 - 📫 Reach me at **dibyendubiswas1998@gmail.com**
 
@@ -51,13 +51,14 @@ over **Gemini** and **OpenAI** image models, with guardrails, prompt validation 
 
 ### 🚀 What I've Built
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**Creative OS**](https://apps.yarnit.app/ecommerce-app/apps/retails/creative-studio) · Yarnit | AI creative studio that turns a brand's brief and product photos into on-brand product images (free-style and template shots), with 6 image models, guardrails and an 8-check vision validator | Google ADK, Gemini, GPT Image, FastAPI, GCS |
-| [**Ad Studio**](https://apps.yarnit.app/ecommerce-app/apps/retails/ad-studio) · Yarnit | Automated ad campaign launch: product extraction from a URL, ad images on any aspect ratio, brand kits, campaign ideas and ad copy for Meta, Google and LinkedIn | Google ADK, OpenAI, Gemini, FastAPI, MongoDB |
-| **AskEagle** · Aiqwip | Enterprise pharmaceutical RAG over 20,000+ documents and 400k+ records, with hybrid RAG + text-to-SQL and multi-layer memory | LangChain, LangGraph, FastAPI, PostgreSQL, Redis |
-| **Talent Suite** · Aiqwip | AI hiring automation: resume screening, JD matching, AI voice interviews and scoring, cutting manual screening by 60% | FastAPI, PostgreSQL, Redis, Celery, ElevenLabs |
-| **Agentic Knowledge Base Chatbot** · Freelance | Configurable AI tutors with RAG, file/URL ingestion and embeddable widgets for LMS platforms like Moodle | LangGraph, FastAPI, AWS |
+| Project | Problem | Solution | Stack |
+|---|---|---|---|
+| 🎨 [**Creative OS**](https://apps.yarnit.app/ecommerce-app/apps/retails/creative-studio)<br>AI Creative Studio · Yarnit | Brands need many studio-quality product photos (flat lay, ghost mannequin, on-model). Photoshoots are slow and costly, and generic AI images change the product or break brand rules. | Turns a brief and the product's own photos into on-brand product images, free-style or from shot templates.<br>• Google ADK workflows: 2 main flows, 7 sub-workflows, 14 nodes<br>• Auto selection across 6 image models<br>• Reference tagging keeps products exact and faces identity-locked<br>• Guardrails, prompt validator and 8-check vision validator (pass at 70/100) with auto rework<br>• Live webhook progress and per-call cost tracking | Google ADK, Gemini, GPT Image, FastAPI, MongoDB, GCS |
+| 📣 [**Ad Studio**](https://apps.yarnit.app/ecommerce-app/apps/retails/ad-studio)<br>Automated Ad Campaign Launch · Yarnit | Launching a campaign means making product ads in many sizes, writing copy for each platform and staying on brand, all by hand. | Goes from a product page URL to ready-to-publish ad creatives and copy.<br>• Extracts up to 5 products with photos from a URL<br>• Combines 1–5 products with an ad template on any aspect ratio<br>• Brand kits: logo, colours, fonts and brand rules<br>• Up to 15 campaign ideas and 15 variations each<br>• Ad copy for Meta, Google and LinkedIn<br>• 3-layer quality gates (pass at 70/100): the LLM scores, code decides | Google ADK, OpenAI, Gemini, FastAPI, MongoDB, GCS |
+| ✍️ [**Blog Generation**](https://apps.yarnit.app/ecommerce-app/apps/retails/blog-generation)<br>SEO Blog Engine · Yarnit | Stores need regular SEO blogs that feature their products. Doing it by hand takes hours of research and writing, and generic AI blogs are thin and ungrounded. | Turns a brief and store products into a publish-ready blog in 3 human-reviewed steps: Topics → Outline → Blog.<br>• Researches Google, People Also Ask, related searches, Semrush keywords and the store's own blogs<br>• Topics scored on demand, product relevance, commercial value and content gap<br>• Outline with sections, word targets, keywords, FAQ and links<br>• Full SEO blog self-reviewed on 6 weighted scores; below 70 is revised<br>• Header and section images in 11 layouts<br>• Guardrails for policy, brand rules, prompt injection and jailbreaks | Google ADK, Gemini, SerpApi, Apify, FastAPI, MongoDB, GCS |
+| 🧪 **AskEagle**<br>Enterprise Pharma RAG · Aiqwip | Knowledge was spread across 20,000+ research documents and 400k+ database records, so finding reliable answers took hours. | Secure conversational RAG over documents and structured data.<br>• Dual ingestion with Unstructured.io and Azure Document Intelligence (+30% retrieval relevance)<br>• Hybrid RAG + text-to-SQL with LangGraph<br>• Multi-layer memory with session isolation (35% lower latency) | LangChain, LangGraph, FastAPI, PostgreSQL, Redis |
+| 🧑‍💼 **Talent Suite**<br>AI Hiring Automation · Aiqwip | Recruiters spent most of their time screening resumes and running first-round interviews by hand. | End-to-end hiring automation.<br>• JD–resume matching (+35% shortlisting accuracy)<br>• AI voice interviews with reports, scoring and cheating signals<br>• 60% less manual screening | FastAPI, PostgreSQL, Redis, Celery, ElevenLabs |
+| 🎓 **Agentic Knowledge Base Chatbot**<br>Freelance | LMS platforms needed subject-specific AI tutors without building a chatbot per course. | Configurable AI tutors from uploaded files and URLs.<br>• RAG with LangGraph<br>• Choice of OpenAI or Claude<br>• Embeddable widget for platforms like Moodle | LangGraph, FastAPI, PostgreSQL, AWS |
 
 ---
 
@@ -107,11 +108,14 @@ over **Gemini** and **OpenAI** image models, with guardrails, prompt validation 
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-**📚 Document Processing**
+**📚 Data Collection & Document Processing**
 
 ![Unstructured.io](https://img.shields.io/badge/Unstructured.io-000000?style=flat)
 ![Azure Document Intelligence](https://img.shields.io/badge/Azure%20Document%20Intelligence-0078D4?style=flat&logo=microsoftazure&logoColor=white)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-43B02A?style=flat)
+![SerpApi](https://img.shields.io/badge/SerpApi-1E88E5?style=flat)
+![Apify](https://img.shields.io/badge/Apify-97D700?style=flat&logo=apify&logoColor=white)
+![Semrush](https://img.shields.io/badge/Semrush-FF642D?style=flat&logo=semrush&logoColor=white)
 
 **📈 ML, Deep Learning & Computer Vision**
 
