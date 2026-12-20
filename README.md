@@ -20,12 +20,12 @@
 
 ### 👨‍💻 About Me
 
-**AI Engineer** with **2+ years of hands-on experience** in AI/ML, building **production multi-agent systems**, **RAG platforms** and **AI creative tools for e-commerce**.
+**AI Engineer** with **2.5+ years of hands-on experience** in AI/ML, building **production multi-agent systems**, **RAG platforms** and **AI creative tools for e-commerce**.
 At **Yarnit**, I build the AI backends of **Creative Studio** and **Ad Studio**: deterministic **Google ADK** workflows
 over **Gemini** and **OpenAI** image models, with guardrails, prompt validation and **vision-based image validation** at every stage.
 
 - 🔭 Currently working as an **AI Engineer at Yarnit**
-- 🎓 Completed **BCA from IGNOU** (2023);
+- 🎓 Completed **BCA from IGNOU** (2023)
 - 🎓 Pursuing an **MCA at Jain University (Online)**, 2027–2029
 - 🌱 Going deeper into **Agentic AI architecture**, **LLM deployment** and **system design**
 - 💬 Ask me about **multi-agent workflows, Google ADK / LangGraph, RAG pipelines, FastAPI, AI image generation**
@@ -36,13 +36,16 @@ over **Gemini** and **OpenAI** image models, with guardrails, prompt validation 
 
 ### 💼 Experience
 
-| Role | Company | Duration |
-|---|---|---|
-| **AI Engineer** | Yarnit | Apr 2026 – Present |
-| **AI Engineer** | Aiqwip | Apr 2025 – Mar 2026 |
-| **AI/ML Engineer** (Freelance) | Independent | Mar 2025 – Apr 2025 |
-| **AI Engineer Intern** | EDZLearn Services Pvt. Ltd. | Mar 2024 – Aug 2024 |
-| **Data Scientist Intern** | iNeuron.ai | Sep 2023 – Dec 2023 |
+**Total: 2 yrs 8 mos** in AI/ML · 1 yr 7 mos full-time + 1 yr 1 mo internships & freelance
+
+| Role | Company | Type | Duration | Time | Location |
+|---|---|---|---|---|---|
+| **Artificial Intelligence Engineer** | Yarnit | Full-time | May 2026 – Present | 8 mos | Bengaluru · Hybrid |
+| **Generative AI Engineer** | Aiqwip | Full-time | Jun 2025 – May 2026 | 1 yr | Bengaluru · On-site |
+| **Generative AI Engineer Intern** | Aiqwip | Internship | Apr 2025 – Jun 2025 | 3 mos | Remote |
+| **AI/ML Engineer** | Independent | Freelance | Mar 2025 | 1 mo | Remote |
+| **AI Engineer** | EDZLearn Services Pvt. Ltd. | Internship | Mar 2024 – Aug 2024 | 6 mos | Remote |
+| **Data Scientist Intern** | iNeuron.ai | Internship | Sep 2023 – Dec 2023 | 4 mos | Remote |
 
 ---
 
